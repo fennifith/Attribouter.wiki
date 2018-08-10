@@ -4,7 +4,7 @@ For no specific reason, each configuration file must have an `<about>` tag as it
 
 Because wedge classes are instantiated from the configruation file, the wedge's tag in the file must be the class name of the wedge that should be instantiated, including the package name. This is the same as adding a custom view to a layout file.
 
-With this information, we can now create a simple configuration file using the [`App`](./wedges/APP.md), [`Contributors`](./wedges/CONTRIBUTORS.md), and [`Licenses`](./wedges/LICENSES.md) wedges as follows.
+With this information, we can now create a simple configuration file using the [`App`](AppWedge), [`Contributors`](ContributorsWedge), and [`Licenses`](LicensesWedge) wedges as follows.
 
 ```xml
 <about>
@@ -22,7 +22,7 @@ This will create a screen that displays information about your app, followed by 
 
 ## Option 1: The GitHub API
 
-As stated in their documentation, both the [`AppWedge`](./wedges/APP.md) and the [`ContributorsWedge`](./wedges/CONTRIBUTORS.md) have an attribute titled `repo` that accepts the full name of a GitHub repository. Let's say that the repository for your app is [TheAndroidMaster/Pasta-for-Spotify](https://jfenn.me/redirects/?t=github&d=Pasta-for-Spotify). In that case, you can modify the file as follows:
+As stated in their documentation, both the [`AppWedge`](AppWedge) and the [`ContributorsWedge`](ContributorsWedge) have an attribute titled `repo` that accepts the full name of a GitHub repository. Let's say that the repository for your app is [TheAndroidMaster/Pasta-for-Spotify](https://jfenn.me/redirects/?t=github&d=Pasta-for-Spotify). In that case, you can modify the file as follows:
 
 ```xml
 <about>
@@ -85,7 +85,7 @@ If your project does not have a GitHub repository or you want some information t
 
 > "This should be fairly easy. All that you need to do is combine the two previous options, right?"
 
-Actually, there is one extra step - if you do not define the `login` attribute on all of the [`ContributorWedge`](./wedges/CONTRIBUTOR.md)s, you will end up with two sets of contributors - one from the configuration file and one from the GitHub API. Similar attributes are used to merge duplicate wedges like [`LinkWedge`](./wedges/LINK.md)s and [`LicenseWedge`](./wedges/LICENSE.md)s, so you should check out ["Overriding Resources and Providing Translations"](../RESOURCES.md) if the results of this option confuse you. When you are done, the end result should look something like this:
+Actually, there is one extra step - if you do not define the `login` attribute on all of the [`ContributorWedge`](ContributorWedge)s, you will end up with two sets of contributors - one from the configuration file and one from the GitHub API. Similar attributes are used to merge duplicate wedges like [`LinkWedge`](LinkWedge)s and [`LicenseWedge`](LicenseWedge)s, so you should check out ["Overriding Resources and Providing Translations"](Overriding-Resources-and-Providing-Translations) if the results of this option confuse you. When you are done, the end result should look something like this:
 
 ```xml
 <about>
