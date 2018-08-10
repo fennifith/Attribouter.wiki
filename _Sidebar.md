@@ -8,7 +8,7 @@
 ## Docs
 
 - [AppWedge](./AppWedge)
-- [ContributorsWedge](.ContributorsWedge)
+- [ContributorsWedge](./ContributorsWedge)
 	- [ContributorWedge](./ContributorWedge)
 - [LicensesWedge](./LicensesWedge)
 	- [LicenseWedge](./LicenseWedge)
