@@ -1,4 +1,4 @@
-The `LicensesWedge` displays a list of child [`LicenseWedge`](./LICENSE.md)s with a title at the top. If the `showDefaults` attribute is undefined or `true`, this list will be merged with the licenses used by Attribouter. See ["Overriding Resources and Providing Translations"](../RESOURCES.md) for more information on how merges work.
+The `LicensesWedge` displays a list of child [`LicenseWedge`](LicenseWedge)s with a title at the top. If the `showDefaults` attribute is undefined or `true`, this list will be merged with the licenses used by Attribouter. See ["Overriding Resources and Providing Translations"](Overriding-Resources-and-Providing-Translations) for more information on how merges work.
 
 ## Example
 
