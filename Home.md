@@ -10,7 +10,7 @@ Welcome to Attribouter's in-depth documentation page! It provides several exampl
 ## Docs
 
 - [AppWedge](./AppWedge)
-- [ContributorsWedge](.ContributorsWedge)
+- [ContributorsWedge](./ContributorsWedge)
 	- [ContributorWedge](./ContributorWedge)
 - [LicensesWedge](./LicensesWedge)
 	- [LicenseWedge](./LicenseWedge)
