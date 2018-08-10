@@ -1,4 +1,4 @@
-The `TranslatorWedge` displays information about a translator in an only slightly more concise layout than the [`ContributorWedge`](./CONTRIBUTOR.md).
+The `TranslatorWedge` displays information about a translator in an only slightly more concise layout than the [`ContributorWedge`](ContributorWedge).
 
 ## Example
 
