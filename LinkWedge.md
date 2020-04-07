@@ -7,7 +7,7 @@ By default, `AppWedge` links are displayed below the app description, `Contribut
 ## Example
 
 ```xml
-<me.jfenn.attribouter.wedges.link.LinkWedge
+<me.jfenn.attribouter.wedges.LinkWedge
     name="Documentation"
     url="https://jfenn.me/Attribouter/"
     icon="@drawable/ic_book"
