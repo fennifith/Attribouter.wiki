@@ -36,7 +36,7 @@ The `EmailLinkWedge` accepts only two attributes: `priority` (inherited from `Li
 #### Example
 
 ```xml
-<me.jfenn.attribouter.wedges.link.EmailLinkWedge
+<me.jfenn.attribouter.wedges.EmailLinkWedge
     email="dev@jfenn.me"
     priority="6" />
 ```
@@ -52,6 +52,6 @@ The `PlayStoreLinkWedge` accepts one attribute (`priority`) and determines the p
 #### Example
 
 ```xml
-<me.jfenn.attribouter.wedges.link.PlayStoreLinkWedge
+<me.jfenn.attribouter.wedges.PlayStoreLinkWedge
     priority="5" />
 ```
