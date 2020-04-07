@@ -6,7 +6,7 @@ If only the `repo` attribute is specified, this wedge can fetch all of its neces
 
 ```xml
 <me.jfenn.attribouter.wedges.LicenseWedge
-        repo="TheAndroidMaster/Attribouter"
+        repo="fennifith/Attribouter"
         description="I'm pickle riiiiiiiiiiiiiiiiiiiiiiiiick!"
         website="https://jfenn.me/about/?Attribouter"
         license="apache-2.0"
