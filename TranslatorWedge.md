@@ -4,7 +4,7 @@ The `TranslatorWedge` displays information about a translator in an only slightl
 
 ```xml
 <me.jfenn.attribouter.wedges.TranslatorWedge
-        login="TheAndroidMaster"
+        login="fennifith"
         name="James Fenn"
         avatar="https://avatars3.githubusercontent.com/u/13000407"
         locales="en,fr"
