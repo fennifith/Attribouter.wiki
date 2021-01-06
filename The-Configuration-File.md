@@ -22,7 +22,7 @@ This will create a screen that displays information about your app, followed by 
 
 ## Option 1: The GitHub API
 
-As stated in their documentation, both the [`AppWedge`](AppWedge) and the [`ContributorsWedge`](ContributorsWedge) have an attribute titled `repo` that accepts the full name of a GitHub repository. Let's say that the repository for your app is [TheAndroidMaster/Pasta-for-Spotify](https://jfenn.me/redirects/?t=github&d=Pasta-for-Spotify). In that case, you can modify the file as follows:
+As stated in their documentation, both the [`AppWedge`](AppWedge) and the [`ContributorsWedge`](ContributorsWedge) have an attribute titled `repo` that accepts the full name of a GitHub repository. Let's say that the repository for your app is [fennifith/Pasta-for-Spotify](https://github.com/fennifith/Pasta-for-Spotify). In that case, you can modify the file as follows:
 
 ```xml
 <about>
@@ -38,7 +38,7 @@ As stated in their documentation, both the [`AppWedge`](AppWedge) and the [`Cont
 </about>
 ```
 
-The `AppWedge` now displays the repository's description, a link to the Pasta-for-Spotify repository on GitHub, and a link to the project's homepage ([https://jfenn.me/apps/pasta](https://jfenn.me/apps/pasta/)), and the `ContributorsWedge` includes all of [the people that have contributed to it](https://jfenn.me/redirects/?t=github&d=Pasta-for-Spotify/graphs/contributors).
+The `AppWedge` now displays the repository's description, a link to the Pasta-for-Spotify repository on GitHub, and a link to the project's homepage ([https://jfenn.me/apps/pasta](https://jfenn.me/apps/pasta/)), and the `ContributorsWedge` includes all of [the people that have contributed to it](https://github.com/fennifith/Pasta-for-Spotify/graphs/contributors).
 
 ## Option 2: Attributes and Children
 
@@ -58,7 +58,6 @@ If your project does not have a GitHub repository or you want some information t
       name="James Fenn"
       avatar="https://avatars3.githubusercontent.com/u/13000407"
       task="Developer"
-      bio="Android developer and co-founder of @DoubleDotLabs. Writes Java, C, and HTML. PHP confuses me."
       blog="https://jfenn.me/"
       email="me@jfenn.me" />
       
@@ -72,7 +71,6 @@ If your project does not have a GitHub repository or you want some information t
       name="Alexandre Piveteau"
       avatar="https://avatars1.githubusercontent.com/u/6318990"
       task="Contributor"
-      bio="Student in Computer Science @ETHZ. Consulting @ Taktil GmbH"
       blog="https://alexandrepiveteau.ch" />
   
   </ContributorsWedge>
@@ -105,7 +103,6 @@ Actually, there is one extra step - if you do not define the `login` attribute o
       name="James Fenn"
       avatar="https://avatars3.githubusercontent.com/u/13000407"
       task="Developer"
-      bio="Android developer and co-founder of @DoubleDotLabs. Writes Java, C, and HTML. PHP confuses me."
       blog="https://jfenn.me/"
       email="me@jfenn.me" />
       
@@ -121,7 +118,6 @@ Actually, there is one extra step - if you do not define the `login` attribute o
       name="Alexandre Piveteau"
       avatar="https://avatars1.githubusercontent.com/u/6318990"
       task="Contributor"
-      bio="Student in Computer Science @ETHZ. Consulting @ Taktil GmbH"
       blog="https://alexandrepiveteau.ch" />
   
   </ContributorsWedge>
