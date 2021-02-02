@@ -1,4 +1,4 @@
-The `AppWedge` displays the app icon, name, version, and links to the project sites in a centered layout. By default, the icon and app name are fetched from your app's `AndroidManifest.xml`, and all other information is fetched from the repo API if the `repo` attribute has been specified.
+The `AppWedge` displays the app icon, name, version, and links to the project sites in a small layout. By default, the icon and app name are fetched from your app's `AndroidManifest.xml`, and all other information is fetched from the repo API if the `repo` attribute has been specified.
 
 ## Example
 
@@ -7,7 +7,6 @@ The `AppWedge` displays the app icon, name, version, and links to the project si
     repo="github:fennifith/Attribouter"
     icon="@mipmap/ic_launcher"
     title="Attribouter"
-    description="Attribouter is a library that does things."
     websiteUrl="https://jfenn.me/Attribouter/" />
 ```
 
@@ -18,7 +17,7 @@ The `AppWedge` displays the app icon, name, version, and links to the project si
 |repo|String (name/repository)|The repository URI to fetch data from.|
 |icon|String (URL) / Drawable Resource|The app icon to display.|
 |title|String|The app title to show (defaults to the application label if unspecified).|
-|description|String / String Resource|A short description of the app/project.|
+|description|String / String Resource|A short description of the app/project (no longer shown in the UI - still supported for custom layouts, though).|
 |playStoreUrl|String / String Resource (URL)|The URL of the app on the Play Store (generated from the package name by default).|
 |websiteUrl|String / String Resource (URL)| The website of the project.|
 |repoUrl|String / String Resource (URL)|The URL for the open source GitHub project. You do not need to define this unless the URL inferred from the `repo` attribute is incorrect.|
